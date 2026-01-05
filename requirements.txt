@@ -1,0 +1,4 @@
+google-adk>=1.0.0
+google-cloud-bigquery>=3.25.0
+python-dotenv>=1.0.0
+colorama>=0.4.6

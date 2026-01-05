@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bigquery-sql-agent"
+version = "0.1.0"
+description = "A BigQuery SQL Agent powered by Google Gemini & Google ADK"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["bigquery", "gemini", "sql", "agent", "google-adk", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "google-adk>=1.0.0",
+    "google-cloud-bigquery>=3.25.0",
+    "python-dotenv>=1.0.0",
+    "colorama>=0.4.6",
+]
+
+[project.scripts]
+bigquery-agent = "bigquery_agent.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/GoogleBigQueryAgent"
+Repository = "https://github.com/yourusername/GoogleBigQueryAgent"
+Issues = "https://github.com/yourusername/GoogleBigQueryAgent/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bigquery_agent*"]
